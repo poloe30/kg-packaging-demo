@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102c3f">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="金固德工业包装作业平台手机使用说明。看方案、试排程、领料、看包装动画。">
+<title>金固德平台使用说明</title>
+<style>
+:root{color:#173348;background:#f0f5f6;font-family:system-ui,"Microsoft YaHei",sans-serif;line-height:1.65;--green:#007469;--line:#d5e3e7}
+*{box-sizing:border-box}body{margin:0}a{color:#006b62}a:focus-visible,summary:focus-visible{outline:3px solid #50bcac;outline-offset:3px}
+.wrap{width:min(100% - 32px,840px);margin-inline:auto}
+header{background:#102c3f;color:#f5fbfe;padding:28px 0 34px;border-bottom:4px solid #24ad98}
+.brand{color:#a8d4d5;font-size:.875rem;margin:0 0 10px}h1,h2,h3{line-height:1.35;margin:0}
+h1{font-size:clamp(1.8rem,6vw,3rem);letter-spacing:.025em}h2{font-size:1.32rem;margin-bottom:10px}h3{font-size:1.08rem}
+p{margin:.55rem 0;overflow-wrap:anywhere}.lead{max-width:40rem;color:#d5e7ef}
+.actions,.links{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.action{background:#e0f8f3;border:1px solid #c5e5df;border-radius:7px;color:#00554d;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 15px;text-decoration:none;font-weight:650}
+.action.secondary{background:transparent;color:white;border-color:#799ca9}
+main{padding-block:18px 42px} section{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(15px,4vw,25px);margin-bottom:15px}
+.tip{padding:10px 13px;border-left:4px solid #27a58f;background:#eef9f7}
+nav{margin-bottom:15px}nav a{display:inline-flex;align-items:center;padding:6px 12px;min-height:44px;border:1px solid var(--line);border-radius:7px;text-decoration:none;background:white}
+.route{list-style:none;padding:0;margin:0;counter-reset:step}
+.route li{counter-increment:step;position:relative;padding:16px 0 16px 44px;border-top:1px solid var(--line)}
+.route li::before{content:counter(step);display:grid;place-items:center;position:absolute;left:0;top:16px;width:31px;height:31px;border-radius:50%;background:#dff4ef;color:#006456;font-weight:700}
+.route a{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+summary{cursor:pointer;font-weight:650;padding:12px 0;min-height:44px}
+details{border-top:1px solid var(--line)}
+figure{margin:12px 0 0}img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px}figcaption,footer{color:#466273;font-size:.875rem}footer{padding:0 0 24px}
+@media(max-width:380px){.wrap{width:calc(100% - 24px)}header{padding-top:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p class="brand">金固德工业包装作业平台 · V1.0 演示</p>
+<h1>平台使用说明</h1>
+<p class="lead">手机上先看客户门户，再跟着同一张示例订单试设计、排程、包装和交付。</p>
+<div class="actions"><a class="action" href="../demo/portal/KG-DEMO-001/">打开手机客户门户</a><a class="action secondary" href="../">打开完整平台</a></div>
+</div></header>
+<main class="wrap">
+<nav class="links" aria-label="说明目录"><a href="#phone">手机怎么用</a><a href="#order">跟单操作</a><a href="#help">常见问题</a></nav>
+<section id="phone">
+<h2>手机上先试这三步</h2>
+<ol class="route">
+<li><h3>打开客户门户</h3><p>先看顶部订单进度。向下滑到「包装方案」，点「拆解」「透视」看木箱和里面的设备。单指在模型上拖动可旋转，右边的 ＋ 和 − 可缩放。</p></li>
+<li><h3>看确认、交付和服务</h3><p>切到「确认与交付」看方案确认、报价和发货状态。要试提交需求，点顶部「提交新需求」，或在「服务与咨询」填写一条模拟问题。</p></li>
+<li><h3>进入完整工作台</h3><p>点「退出门户」进入驾驶舱，再点左上角菜单 ☰ 切换模块。上方订单下拉框切换项目，建议先用 KG-DEMO-001。</p></li>
+</ol>
+<p class="tip">如果微信里的模型旋转或资料下载用不了，点微信右上角菜单，选择在浏览器打开。</p>
+<details><summary>查看手机界面示意</summary><figure><img src="portal.webp" width="390" height="844" loading="lazy" alt="客户门户手机界面，含订单里程碑和包装方案切换"><figcaption>客户门户中的里程碑和包装方案，向下滑可以查看模型。</figcaption></figure></details>
+</section>
+<section id="order">
+<h2>跟一张订单操作</h2>
+<p>以下入口均打开示例订单 KG-DEMO-001。只想看动画，可以直接跳到第 4 步。</p>
+<ol class="route">
+<li><h3>找工位和工单</h3><p>进入驾驶舱，点「从一张订单开始」。打开「订单路径」，点「装配区」再点工单，看工位、班组和当前任务。</p><a href="../">进入企业驾驶舱</a></li>
+<li><h3>改一个包装尺寸</h3><p>手机在「包装设计台」点「参数」，把设备长 2400 改为 2800 mm。切回「模型」看内包络长变为 3000 mm。点「保存新草案」，再进入「版本复核」，依次提交演示复核、记录已查看、交接至工单。</p><a href="../#/design/KG-DEMO-001">打开包装设计台</a></li>
+<li><h3>试排程、查缺料</h3><p>进「人员与资源」，点「试排 300 分钟」，确认装配负荷由 104.5% 降至 95.5% 后点「应用演示排程」。查缺料时进入「物料与仓储」，选择有短缺的材料，依次采购、模拟到货、验收入库、预留和领用。改尺寸后，按页面的新用量操作。</p><a href="../#/people/KG-DEMO-001">打开人员与资源</a></li>
+<li><h3>看包装动画和工艺卡</h3><p>进「作业流程」，点「包装动画」后点「播放」，也可手动前后切换。切回「作业卡」，在当前节点按「开始任务」「完成并流转」推进。按钮禁用时，先按提示补前置条件。</p><a href="../demo/order/KG-DEMO-001/">打开作业流程</a></li>
+<li><h3>处理异常并核对交付</h3><p>在「品质追溯」可登记不合格，工单会挂起。登记模拟整改并复检后恢复。后续依次完成完工检查、装载试排、模拟发货与签收，最后回客户门户查看进度。</p><a href="../#/quality/KG-DEMO-001">打开品质追溯</a></li>
+</ol>
+</section>
+<section id="help">
+<h2>继续体验时常用的操作</h2>
+<details><summary>怎么回到初始样本？</summary><p>打开完整平台，点左上角 ☰，在菜单底部选「重置演示」，再点「确认重置」。有需要保留的记录，可以先导出。</p></details>
+<details><summary>换手机以后进度还在吗？</summary><p>操作记录保存在当前浏览器。换手机、换浏览器或使用无痕窗口时，会从一份新的样本开始。</p></details>
+<details><summary>怎么把入口发给别人？</summary><p>可以直接转发本说明页。平台右上角也有分享按钮，能复制当前示例的入口。</p></details>
+</section>
+</main>
+<footer class="wrap">本页用于演示教学。请使用虚构资料体验。</footer>
+</body>
+</html>
